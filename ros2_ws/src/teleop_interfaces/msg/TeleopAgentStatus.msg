@@ -1,0 +1,10 @@
+builtin_interfaces/Time stamp
+string server_id
+string owner_id
+string mode
+string state
+bool busy
+string reason
+string settings_json
+string diagnostics_json
+string telemetry_json

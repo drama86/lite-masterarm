@@ -1,0 +1,15 @@
+uint8 DISCONNECTED=0
+uint8 READY=1
+uint8 FOLLOWING=2
+uint8 FORCE_FEEDBACK=3
+uint8 FAULT=4
+builtin_interfaces/Time stamp
+uint8 state
+string session_id
+string owner_id
+bool feedback_enabled
+bool limited
+string reason
+float64[5] feedback_age_ms
+float64 control_period_ms
+float64 round_trip_ms

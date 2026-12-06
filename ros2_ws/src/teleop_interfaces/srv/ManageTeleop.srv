@@ -1,0 +1,19 @@
+uint8 CREATE=0
+uint8 FOLLOW=1
+uint8 FORCE=2
+uint8 STOP=3
+uint8 RESET=4
+uint8 operation
+string owner_id
+string request_id
+string session_id
+string mapping_version
+float64[6] master_reference
+---
+bool success
+string message
+string session_id
+uint8 state
+float64[6] slave_reference
+float64[6] lower_limits
+float64[6] upper_limits

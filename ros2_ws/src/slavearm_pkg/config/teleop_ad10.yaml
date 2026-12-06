@@ -1,0 +1,7 @@
+ad10_teleop:
+  ros__parameters:
+    # Verify each real joint's sign, zero, ratio and physical stop before enabling.
+    hardware_calibrated: false
+    scale: [1.0, 1.0, 1.0, 1.0, 1.0]
+    offset: [0.0, 0.0, 0.0, 0.0, 0.0]
+    max_velocity: [0.3, 0.3, 0.3, 0.3, 0.3]

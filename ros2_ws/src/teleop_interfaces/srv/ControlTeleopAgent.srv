@@ -1,0 +1,11 @@
+# Operations: connect, check, preview, follow, stop, reset, prepare_full,
+# activate_full, deactivate_full. Stop is independent of other pending work.
+string operation
+string client_id
+string request_id
+uint64 sequence
+string settings_json
+---
+bool success
+string message
+string result_json

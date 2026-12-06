@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="new_urdf">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.010697 0.010447 -0.010599"
+        rpy="0 0 0" />
+      <mass
+        value="1.432" />
+      <inertia
+        ixx="0.0034961"
+        ixy="-1.1909E-07"
+        ixz="8.0763E-09"
+        iyy="0.0034961"
+        iyz="8.0883E-09"
+        izz="0.0069445" />
+    </inertial>
+  </link>
+  <link
+    name="Link1">
+    <inertial>
+      <origin
+        xyz="3.6314E-05 -0.013071 0.037328"
+        rpy="0 0 0" />
+      <mass
+        value="0.515" />
+      <inertia
+        ixx="0.00015304"
+        ixy="1.6929E-08"
+        ixz="-1.8574E-08"
+        iyy="0.00014674"
+        iyz="2.9483E-05"
+        izz="0.00010035" />
+    </inertial>
+  </link>
+  <joint
+    name="joint1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.04905"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="2"
+      velocity="3" />
+  </joint>
+  <link
+    name="Link2">
+    <inertial>
+      <origin
+        xyz="3.8354E-05 -0.070197 -0.0085114"
+        rpy="0 0 0" />
+      <mass
+        value="0.348" />
+      <inertia
+        ixx="0.00035462"
+        ixy="-1.868E-08"
+        ixz="-1.693E-08"
+        iyy="6.8014E-05"
+        iyz="-1.1535E-06"
+        izz="0.00038606" />
+    </inertial>
+  </link>
+  <joint
+    name="joint2"
+    type="revolute">
+    <origin
+      xyz="0 0.026797 0.05"
+      rpy="0 1.5708 1.5708" />
+    <parent
+      link="Link1" />
+    <child
+      link="Link2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.57"
+      upper="0.3"
+      effort="2"
+      velocity="3" />
+  </joint>
+  <link
+    name="Link3">
+    <inertial>
+      <origin
+        xyz="-0.10707 -0.053906 0.012102"
+        rpy="0 0 0" />
+      <mass
+        value="0.399" />
+      <inertia
+        ixx="0.00029693"
+        ixy="-0.00035124"
+        ixz="6.159E-06"
+        iyy="0.0008168"
+        iyz="3.23E-06"
+        izz="0.0010596" />
+    </inertial>
+  </link>
+  <joint
+    name="joint3"
+    type="revolute">
+    <origin
+      xyz="0 -0.1 -0.0548"
+      rpy="0 0 -1.5708" />
+    <parent
+      link="Link2" />
+    <child
+      link="Link3" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-0.3"
+      upper="5.24"
+      effort="2"
+      velocity="3" />
+  </joint>
+  <link
+    name="Link4">
+    <inertial>
+      <origin
+        xyz="-0.01827 0.009206 0.00015413"
+        rpy="0 0 0" />
+      <mass
+        value="0.139" />
+      <inertia
+        ixx="5.5055E-05"
+        ixy="1.9381E-05"
+        ixz="-2.1657E-05"
+        iyy="8.3751E-05"
+        iyz="1.0913E-05"
+        izz="8.6598E-05" />
+    </inertial>
+  </link>
+  <joint
+    name="joint4"
+    type="revolute">
+    <origin
+      xyz="-0.13931 -0.0702 0.0505"
+      rpy="0 0 -2.6748" />
+    <parent
+      link="Link3" />
+    <child
+      link="Link4" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-5.24"
+      upper="0.3"
+      effort="2"
+      velocity="3" />
+  </joint>
+  <link
+    name="Link5">
+    <inertial>
+      <origin
+        xyz="9.221E-06 6.649E-05 0.057155"
+        rpy="0 0 0" />
+      <mass
+        value="0.208" />
+      <inertia
+        ixx="9.3842E-05"
+        ixy="-1.092E-07"
+        ixz="-1.1862E-08"
+        iyy="0.00010824"
+        iyz="6.0046E-09"
+        izz="3.4104E-05" />
+    </inertial>
+  </link>
+  <joint
+    name="joint5"
+    type="revolute">
+    <origin
+      xyz="-0.044205 0.022275 -0.0207"
+      rpy="1.5708 0 -2.0376" />
+    <parent
+      link="Link4" />
+    <child
+      link="Link5" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-3.14"
+      upper="3.14"
+      effort="1.5"
+      velocity="2" />
+  </joint>
+  <link
+    name="end_Link">
+    <inertial>
+      <origin
+        xyz="-3.6265E-05 -1.1348E-05 -0.020468"
+        rpy="0 0 0" />
+      <mass
+        value="0.01" />
+      <inertia
+        ixx="6.742E-07"
+        ixy="-2.2299E-09"
+        ixz="1.7087E-09"
+        iyy="6.3727E-07"
+        iyz="-1.9706E-10"
+        izz="1.1107E-06" />
+    </inertial>
+  </link>
+  <joint
+    name="joint6"
+    type="revolute">
+    <origin
+      xyz="0 0 0.154"
+      rpy="0 0 0" />
+    <parent
+      link="Link5" />
+    <child
+      link="end_Link" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.57"
+      upper="1.57"
+      effort="1"
+      velocity="2" />
+  </joint>
+</robot>

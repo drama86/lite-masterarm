@@ -1,0 +1,10 @@
+builtin_interfaces/Time stamp
+string session_id
+string mapping_version
+uint64 sequence
+uint64 accepted_command_sequence
+float64[6] positions
+float64[6] sample_age_ms
+bool[6] valid
+bool fault
+string reason

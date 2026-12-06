@@ -1,0 +1,4 @@
+full_arm:
+  can_interface: can1
+  left_params: left_arm.yaml
+  config: teleop_ad10.yaml

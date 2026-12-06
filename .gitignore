@@ -1,0 +1,47 @@
+# VSCode database files
+.vscode/browse.vc.db
+*.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ROS
+install/
+log/
+build/
+*.launch
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python tooling and local environments
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*.egg-info/
+.coverage
+coverage.xml
+htmlcov/
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+
+# Per-machine teleoperation artifacts
+/ros2_ws/build_pc/
+/ros2_ws/install_pc/
+/ros2_ws/log_pc/
+/ros2_ws/build_ad10/
+/ros2_ws/install_ad10/
+/ros2_ws/log_ad10/

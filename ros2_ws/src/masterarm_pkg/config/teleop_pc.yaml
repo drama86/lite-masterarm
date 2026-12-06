@@ -1,0 +1,8 @@
+master_teleop:
+  ros__parameters:
+    owner_id: notebook2
+    stiffness: [0.0, 0.0, 0.0, 0.0, 0.0]
+    damping: [0.0, 0.0, 0.0, 0.0, 0.0]
+    feedback_torque_limit: [0.0, 0.0, 0.0, 0.0, 0.0]
+    feedback_slew: [1.0, 1.0, 1.0, 1.0, 1.0]
+    feedback_profile_verified: false
